@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Weather Dashboard | Gowtham S</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <main class="dashboard">
+    <header class="dash-header">
+      <h1>Live Weather Dashboard</h1>
+      <p class="subtitle">Real-time temperature &amp; 5-day forecast powered by Open-Meteo</p>
+    </header>
+
+    <!-- Step 2: Search form -->
+    <form id="search-form" class="search-form" autocomplete="off">
+      <label for="city-input" class="visually-hidden">City name</label>
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Enter city name (e.g., Pune, Chennai, Karur)..."
+      >
+      <button type="submit" id="search-btn" class="btn-search">Search</button>
+    </form>
+
+    <!-- Step 2: Status area (empty for JS to fill) -->
+    <div id="status-area" class="status-area" role="status" aria-live="polite"></div>
+
+    <!-- Step 2: Current-weather card (empty for JS to fill) -->
+    <section id="current-weather" class="current-weather" aria-label="Current weather"></section>
+
+    <!-- Step 2: Five-column forecast area (empty for JS to fill) -->
+    <section aria-label="5-day weather forecast">
+      <div id="forecast-grid" class="forecast-grid"></div>
+    </section>
+  </main>
+
+</body>
+</html>
